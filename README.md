@@ -32,22 +32,15 @@ The program automatically converts website prices from British Pounds (GBP) to S
 
 ```text
 Book-Price-Tracker/
-├── main.py
-├── models.py
-├── scraper.py
-├── storage.py
-├── requirements.txt
-└── README.md
+│
+├── main.py           # Main menu and input functions
+├── models.py         # Book, Inventory, InvalidPriceError
+├── scraper.py        # BookScraper, CurrencyConverter
+├── storage.py        # Exporter, CsvExporter, ConsoleExporter
+├── requirements.txt  # Required Python libraries
+├── README.md         # Project documentation
+└── .gitignore        # Git ignore rules
 ```
-
-| File | Description |
-| --- | --- |
-| `main.py` | Displays the menu and handles user inputs. |
-| `models.py` | Contains the Book and Inventory classes and price validation. |
-| `scraper.py` | Gets book details from the website and converts prices to LKR. |
-| `storage.py` | Saves and loads data, calculates the summary and exports reports. |
-| `requirements.txt` | Lists the required Python libraries. |
-| `README.md` | Explains the project and how to run it. |
 
 ## Setup and Installation
 
